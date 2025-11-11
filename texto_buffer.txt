@@ -1,0 +1,2 @@
+Ejemplo de acceso a fichero con y sin buffer.
+Esta línea sirve para comparar el rendimiento.Esta línea sirve para comparar el rendimiento.Esta línea sirve para comparar el rendimiento.Esta línea sirve para comparar el rendimiento.Esta línea sirve para comparar el rendimiento.Esta línea sirve para comparar el rendimiento.Esta línea sirve para comparar el rendimiento.Esta línea sirve para comparar el rendimiento.Esta línea sirve para comparar el rendimiento.Esta línea sirve para comparar el rendimiento.
